@@ -114,7 +114,13 @@
       '<path d="M2 32H22V48" fill="none" stroke="var(--s-gaine-bord)" stroke-width="5"/>' +
       '<path d="M66 40H84" stroke="var(--s-gaine-bord)" stroke-width="5"/>' +
       '<circle cx="40" cy="54" r="2.5" fill="var(--s-chaud)"/><circle cx="47" cy="60" r="2" fill="var(--s-chaud)"/>' +
-      '<path d="M20 70Q25 63 29 70z" fill="var(--s-hachure)"/></svg>'
+      '<path d="M20 70Q25 63 29 70z" fill="var(--s-hachure)"/></svg>',
+    module:
+      '<svg viewBox="0 0 86 86" width="86" height="86" aria-hidden="true">' +
+      '<rect x="4" y="24" width="78" height="38" fill="var(--s-gaine)" stroke="var(--s-gaine-bord)" stroke-width="1.5"/>' +
+      '<rect x="28" y="24" width="32" height="38" rx="3" fill="none" stroke="var(--encre-2)" stroke-width="2.5"/>' +
+      '<path d="M30 43C36 29 52 29 58 43C52 57 36 57 30 43Z" fill="var(--carte)" stroke="var(--encre)" stroke-width="2"/>' +
+      '<path d="M6 32h18M6 54h18M64 43h16" stroke="var(--s-air)" stroke-width="3" stroke-linecap="round"/></svg>'
   };
 
   function echapper(s) {

@@ -78,6 +78,15 @@ window.BIBLE = {
       motscles: ["bac à graisses", "BAG", "séparateur à graisses", "débourbeur", "NF EN 1825", "taille nominale", "NS", "restaurant", "cuisine", "eaux grasses", "EG", "pente", "2 %", "DTU 60.11", "DTU 60.1", "DTU 60.33", "culotte", "45°", "ventilation", "vidange", "aspiration", "raccord pompier", "fonte", "PVC", "PP", "PE", "PVC pression", "lave-vaisselle", "CO 31", "pare-flammes", "collier coupe-feu", "règlement d'assainissement", "assimilé domestique", "fécules", "Avis Technique"],
       vignette: "graisses",
       maj: "2026-11-06"
+    },
+    {
+      id: "module-regulation-debit",
+      titre: "Module de régulation de débit (MR)",
+      resume: "À membrane ou à clapet et ressort : ce qui se glisse dans un conduit rond pour garder le débit prévu quand la pression change. Plages de pression, réglage, pose et pièges.",
+      domaines: ["ventilation"],
+      motscles: ["MR", "module de régulation", "régulateur de débit", "débit constant", "autoréglable", "membrane", "clapet", "volet", "ressort", "manuel", "équilibrage", "insert", "gaine circulaire", "conduit rond", "pression différentielle", "VMC", "antenne"],
+      vignette: "module",
+      maj: "2026-12-08"
     }
   ]
 };

@@ -2,6 +2,13 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-12-08 : fiche "Module de régulation de débit (MR)"
+
+- À la demande de l'utilisateur, nouvelle fiche sur les deux types de modules autoréglables : à membrane et à clapet et ressort, avec un schéma en coupe (curseur de pression, plage de chaque type, symbole de plan), les chiffres, un arbre de choix, les vérifications, les pièges et un cas vu sur affaire anonymisé.
+- Sources : deux notices de fabricants lues le jour même ; 34 affirmations, dont 10 à vérifier. Aucune norme propre à ces appareils n'a été lue.
+- À confirmer par l'utilisateur : l'attribution des deux symboles de plan à chaque type.
+- Contrôlé dans le panneau navigateur : les deux types, dans la plage et hors plage, 375 px sans défilement horizontal, aucune erreur ; `node tests/verifier_bible.js` : 0 erreur. Commité sur `dev`, non publié.
+
 ## 2026-11-20 : du blanc sur le vert, et de vraies jauges
 
 - À la demande de l'utilisateur, tout ce qui se pose sur le vert de l'accent passe du noir au blanc, le vert restant : numéros des rubriques, étape active du cours, boutons actifs des schémas, numéros des calculs, coches des listes, pastilles numérotées des schémas de ventilation et de local technique. Une seule variable porte cette encre, `--accent-encre`, désormais blanche dans les deux thèmes.
