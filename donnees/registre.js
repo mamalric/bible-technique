@@ -87,6 +87,15 @@ window.BIBLE = {
       motscles: ["MR", "module de régulation", "régulateur de débit", "débit constant", "autoréglable", "membrane", "clapet", "volet", "ressort", "manuel", "équilibrage", "insert", "gaine circulaire", "conduit rond", "pression différentielle", "VMC", "antenne"],
       vignette: "module",
       maj: "2026-12-08"
+    },
+    {
+      id: "gtb-gtc",
+      titre: "GTB, GTC et décret BACS",
+      resume: "Un cours en 12 étapes, puis la fiche : ce que veulent dire BACS, GTB et GTC, les trois étages d'une installation, les classes A à D de la NF EN ISO 52120-1, et ce qu'impose le décret BACS selon la puissance.",
+      domaines: ["thermique", "chauffage", "electricite"],
+      motscles: ["GTB", "GTC", "BACS", "gestion technique du bâtiment", "gestion technique centralisée", "décret BACS", "R. 175-1", "R. 175-2", "R. 175-3", "70 kW", "290 kW", "2025", "2030", "NF EN ISO 52120-1", "NF EN 15232", "classe A", "classe B", "classe C", "classe D", "supervision", "automate", "régulation", "terrain", "capteur", "actionneur", "bus", "BACnet", "KNX", "LonWorks", "interopérable", "analyse fonctionnelle", "sous-station", "réseau de chaleur", "temps de retour", "inspection", "régulation par pièce", "L. 175-2", "tête communicante", "équilibrage"],
+      vignette: "gtb",
+      maj: "2026-12-10"
     }
   ]
 };

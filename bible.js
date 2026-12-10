@@ -120,7 +120,15 @@
       '<rect x="4" y="24" width="78" height="38" fill="var(--s-gaine)" stroke="var(--s-gaine-bord)" stroke-width="1.5"/>' +
       '<rect x="28" y="24" width="32" height="38" rx="3" fill="none" stroke="var(--encre-2)" stroke-width="2.5"/>' +
       '<path d="M30 43C36 29 52 29 58 43C52 57 36 57 30 43Z" fill="var(--carte)" stroke="var(--encre)" stroke-width="2"/>' +
-      '<path d="M6 32h18M6 54h18M64 43h16" stroke="var(--s-air)" stroke-width="3" stroke-linecap="round"/></svg>'
+      '<path d="M6 32h18M6 54h18M64 43h16" stroke="var(--s-air)" stroke-width="3" stroke-linecap="round"/></svg>',
+    gtb:
+      '<svg viewBox="0 0 86 86" width="86" height="86" aria-hidden="true">' +
+      '<rect x="24" y="6" width="38" height="22" rx="3" fill="var(--carte)" stroke="var(--encre-2)" stroke-width="2"/>' +
+      '<path d="M29 23l7-7 6 4 8-9 6 5" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>' +
+      '<rect x="16" y="36" width="54" height="16" rx="3" fill="var(--s-gaine)" stroke="var(--s-gaine-bord)" stroke-width="1.5"/>' +
+      '<rect x="6" y="60" width="74" height="20" rx="3" fill="var(--s-gaine)" stroke="var(--s-gaine-bord)" stroke-width="1.5"/>' +
+      '<circle cx="18" cy="70" r="4" fill="var(--s-chaud)"/><circle cx="34" cy="70" r="4" fill="var(--s-air)"/><circle cx="50" cy="70" r="4" fill="var(--s-chaud)"/><circle cx="66" cy="70" r="4" fill="var(--s-air)"/>' +
+      '<path d="M43 28v8M43 52v8" stroke="var(--accent)" stroke-width="3" stroke-dasharray="3 3"/></svg>'
   };
 
   function echapper(s) {
