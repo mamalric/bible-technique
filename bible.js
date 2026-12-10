@@ -128,7 +128,16 @@
       '<rect x="16" y="36" width="54" height="16" rx="3" fill="var(--s-gaine)" stroke="var(--s-gaine-bord)" stroke-width="1.5"/>' +
       '<rect x="6" y="60" width="74" height="20" rx="3" fill="var(--s-gaine)" stroke="var(--s-gaine-bord)" stroke-width="1.5"/>' +
       '<circle cx="18" cy="70" r="4" fill="var(--s-chaud)"/><circle cx="34" cy="70" r="4" fill="var(--s-air)"/><circle cx="50" cy="70" r="4" fill="var(--s-chaud)"/><circle cx="66" cy="70" r="4" fill="var(--s-air)"/>' +
-      '<path d="M43 28v8M43 52v8" stroke="var(--accent)" stroke-width="3" stroke-dasharray="3 3"/></svg>'
+      '<path d="M43 28v8M43 52v8" stroke="var(--accent)" stroke-width="3" stroke-dasharray="3 3"/></svg>',
+    feu:
+      '<svg viewBox="0 0 86 86" width="86" height="86" aria-hidden="true">' +
+      '<rect x="4" y="12" width="40" height="66" fill="var(--danger)" fill-opacity=".12"/>' +
+      '<path d="M22 76C10 76 8 62 14 54C16 60 20 60 20 56C16 46 22 34 30 30C28 40 36 46 36 58C36 70 30 76 22 76z" fill="var(--danger)"/>' +
+      '<path d="M22 76C17 76 15 70 18 66C20 68 22 67 22 64C26 68 28 72 26 74C25 76 24 76 22 76z" fill="var(--s-chaud)"/>' +
+      '<rect x="44" y="8" width="12" height="72" fill="var(--s-paroi)" stroke="var(--encre-2)" stroke-width="2"/>' +
+      '<circle cx="70" cy="30" r="12" fill="var(--carte)" stroke="var(--accent)" stroke-width="3"/>' +
+      '<path d="M70 22v8l6 4" fill="none" stroke="var(--encre)" stroke-width="2.5" stroke-linecap="round"/>' +
+      '<path d="M2 80H84" stroke="var(--encre-2)" stroke-width="3"/></svg>'
   };
 
   function echapper(s) {

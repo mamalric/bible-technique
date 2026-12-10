@@ -96,6 +96,15 @@ window.BIBLE = {
       motscles: ["GTB", "GTC", "BACS", "gestion technique du bâtiment", "gestion technique centralisée", "décret BACS", "R. 175-1", "R. 175-2", "R. 175-3", "70 kW", "290 kW", "2025", "2030", "NF EN ISO 52120-1", "NF EN 15232", "classe A", "classe B", "classe C", "classe D", "supervision", "automate", "régulation", "terrain", "capteur", "actionneur", "bus", "BACnet", "KNX", "LonWorks", "interopérable", "analyse fonctionnelle", "sous-station", "réseau de chaleur", "temps de retour", "inspection", "régulation par pièce", "L. 175-2", "tête communicante", "équilibrage"],
       vignette: "gtb",
       maj: "2026-12-10"
+    },
+    {
+      id: "bases-feu",
+      titre: "Les bases du feu : réaction et résistance",
+      resume: "Un cours en 12 étapes, puis la fiche : réaction au feu (M0 à M4, Euroclasses A1 à F) et résistance au feu (SF, PF, CF, R, E, I), le degré des planchers selon le bâtiment, les isolants de la CVC et les traversées de parois.",
+      domaines: ["securite", "chauffage", "ventilation"],
+      motscles: ["feu", "incendie", "réaction au feu", "résistance au feu", "M0", "M1", "M2", "M3", "M4", "Euroclasse", "A1", "A2-s1,d0", "B-s3,d0", "CL-s3,d0", "incombustible", "fumée", "gouttelettes", "SF", "PF", "CF", "stable au feu", "pare-flammes", "coupe-feu", "R", "E", "I", "REI 60", "EI 60", "plancher", "famille d'habitation", "catégorie ERP", "IGH", "code du travail", "calorifuge", "isolant", "laine de roche", "traversée", "calfeutrement", "collier intumescent", "manchon", "PV", "procès-verbal", "DoP", "CO 31", "CH 32", "NF EN 13501-1", "NF EN 13501-2", "arrêté du 22 mars 2026", "bases", "débutant", "cours"],
+      vignette: "feu",
+      maj: "2026-12-10"
     }
   ]
 };
