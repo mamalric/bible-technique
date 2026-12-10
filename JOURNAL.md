@@ -2,6 +2,14 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-12-10 : fiches "GTB, GTC et décret BACS" et "Les bases du feu"
+
+- À la demande de l'utilisateur, deux nouvelles fiches pour débutant, chacune dans son commit sur `dev`. La première démêle BACS, GTB et GTC (et ce qu'on appelle à tort GTB), monte les trois étages d'une installation, lit les classes A à D de la NF EN ISO 52120-1 et ce qu'impose le décret BACS (R. 175-1 à R. 175-6 du CCH) selon la puissance et les dates. La seconde sépare réaction au feu (M0 à M4, Euroclasses, correspondance) et résistance au feu (SF, PF, CF et R, E, I), puis l'applique aux planchers, aux isolants de la CVC et aux traversées ; elle renvoie à la fiche du clapet sans la redire.
+- Chacune a un cours de 12 étapes illustrées, un schéma interactif dessiné pour la bible (classes D à A avec panne de pompe et arrêt de la supervision ; une Euroclasse à composer et un élément au four minute par minute), un arbre de décision, les vérifications, les pièges et un cas vu sur affaire anonymisé. GTB : 120 affirmations, dont 2 à vérifier ; feu : 125, dont 3 à vérifier.
+- Textes lus pour l'occasion : articles R. 175-1 à R. 175-6 du CCH, guide d'application du décret BACS, NF EN ISO 52120-1, arrêtés du 21 novembre 2002 (réaction) et du 22 mars 2026 (résistance), NF EN 13501-1 et 13501-2, règlements habitation, ERP, IGH et code du travail. Cinq textes ajoutés à la bibliothèque privée depuis le portail CSTB, lus sous licence et reformulés.
+- La tuile "Régulation et GTB" de la liste en attente reste mise de côté : la nouvelle fiche ne traite pas la boucle de régulation elle-même. La carte gagne deux tuiles dans l'étape 4.
+- Contrôlé dans le panneau navigateur : console vide, schémas manipulés dans tous leurs états, chaque verdict des deux arbres atteint, thèmes clair et sombre, 375 px sans défilement horizontal (un résultat de calcul trop long de la fiche GTB raccourci pour cela). `node tests/verifier_bible.js` : 0 erreur. Non publié.
+
 ## 2026-12-08 : fiche "Module de régulation de débit (MR)"
 
 - À la demande de l'utilisateur, nouvelle fiche sur les deux types de modules autoréglables : à membrane et à clapet et ressort, avec un schéma en coupe (curseur de pression, plage de chaque type, symbole de plan), les chiffres, un arbre de choix, les vérifications, les pièges et un cas vu sur affaire anonymisé.
