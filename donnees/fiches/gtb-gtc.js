@@ -2,7 +2,7 @@
    Chaque affirmation : { t: texte, s: type de source (voir registre.js), ref: référence }.
    "comme" et "retenir" ne portent pas de badge : "comme" est une image sans chiffre ni règle, "retenir" redit une ligne badgée de l'étape.
    Textes lus en décembre 2026 : code de la construction et de l'habitation, articles R. 175-1 à R. 175-6 (version en vigueur au 2 décembre 2026,
-   R. 175-2 modifié par le décret n° 2025-1343 du 26 décembre 2025) et L. 175-2 ; guide d'application du décret BACS, version 2, janvier 2026 ;
+   R. 175-2 modifié par le décret n° 2025-1343 du 26 décembre 2025, et sa rédaction du 1er juillet 2021 au 9 avril 2023) et L. 175-2 ; guide d'application du décret BACS, version 2, janvier 2026 ;
    arrêté du 25 juin 1980, article CH 34.
    NF EN ISO 52120-1 de mars 2022 (tableaux 5, 6 et A.5), NF S 61-932 de décembre 2024 et NF EN ISO 14644-4 de 2023 lues sous la licence
    du bureau d'études, reformulées, jamais recopiées. L'arrêté du 7 avril 2023 n'a pas été lu directement : il est connu par le guide.
@@ -133,7 +133,8 @@ window.BIBLE_FICHE = {
         { id: "quand", titre: "Les dates", dessin: "gtb_frise",
           lignes: [
             { t: "Bâtiment existant de plus de 290 kW : au plus tard le <b>1er janvier 2025</b>.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 2°" },
-            { t: "Bâtiment existant de plus de 70 kW : dès que le système de chauffage ou de climatisation est renouvelé, et au plus tard le <b>1er janvier 2030</b>.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°, modifié par le décret n° 2025-1343 du 26 décembre 2025" },
+            { t: "Bâtiment existant de plus de 70 kW : dès que le système de chauffage ou de climatisation est renouvelé, pour un renouvellement fait <b>depuis le 9 avril 2023</b>, et au plus tard le <b>1er janvier 2030</b>.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°, dans sa rédaction issue du décret n° 2023-259 du 7 avril 2023, en vigueur depuis le 9 avril 2023, puis modifiée par le décret n° 2025-1343 du 26 décembre 2025" },
+            { t: "Un renouvellement fait avant le 9 avril 2023 ne déclenche rien entre 70 et 290 kW : la rédaction alors en vigueur ne visait que les bâtiments de plus de 290 kW. L'échéance reste le 1er janvier 2030.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 2°, dans sa rédaction en vigueur du 1er juillet 2021 au 9 avril 2023 (seuil de 290 kW) ; date d'entrée en vigueur du décret n° 2023-259 : guide d'application du décret BACS, janvier 2026, p. 3 et 4" },
             { t: "Bâtiment neuf : au-delà de 290 kW si le permis a été déposé à partir du 22 juillet 2021, au-delà de 70 kW s'il a été déposé à partir du 9 avril 2024. Tous les systèmes techniques y sont alors reliés.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 1° et 3° ; dates données par le guide d'application, p. 4" },
             { t: "Dans l'existant, on relie les systèmes de chauffage ou de climatisation au-delà du seuil, plus les autres systèmes techniques (ventilation, eau chaude, éclairage, production d'électricité) dont le raccordement se rembourse en moins de dix ans, aides déduites.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 2° et 4°, et R. 175-1, 4°" },
             { t: "Seule échappatoire : une étude du propriétaire montrant que le système ne se rembourse pas en dix ans.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II" },
@@ -141,10 +142,11 @@ window.BIBLE_FICHE = {
           ],
           calcul: [
             { q: "Bureaux raccordés à un réseau de chaleur, sous-station de 230 kW, rien de renouvelé : quelle échéance ?", op: "70 kW < 230 kW ≤ 290 kW, existant, pas de renouvellement :", res: "1er janvier 2030", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, I et II, 4°" },
-            { q: "Et si le système de chauffage est renouvelé en 2027 ?", op: "renouvellement avant l'échéance :", res: "dès le renouvellement", t: "Le renouvellement déclenche l'obligation avant l'échéance de 2030.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°" }
+            { q: "Et si le système de chauffage est renouvelé en 2027 ?", op: "renouvelé après le 9 avril 2023, avant 2030 :", res: "dès le renouvellement", t: "Le renouvellement déclenche l'obligation avant l'échéance de 2030.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°, en vigueur depuis le 9 avril 2023" },
+            { q: "Et s'il a été renouvelé en 2022 ?", op: "avant le 9 avril 2023, la règle ne visait que plus de 290 kW :", res: "1er janvier 2030", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 2°, dans sa rédaction en vigueur du 1er juillet 2021 au 9 avril 2023 (seuil de 290 kW) ; date d'entrée en vigueur du décret n° 2023-259 : guide d'application du décret BACS, janvier 2026, p. 3 et 4" }
           ],
           comme: "Un contrôle technique de voiture : une date limite pour tous, avancée si l'on change le moteur.",
-          retenir: "Plus de 290 kW : c'était le 1er janvier 2025. Plus de 70 kW : au renouvellement, et au plus tard le 1er janvier 2030." },
+          retenir: "Plus de 290 kW : c'était le 1er janvier 2025. Plus de 70 kW : au renouvellement s'il a lieu depuis le 9 avril 2023, et au plus tard le 1er janvier 2030." },
 
         { id: "quoi", titre: "Ce que doit faire le système",
           intro: "Le décret ne demande pas une classe : il demande quatre fonctions, puis un entretien et une inspection.",
@@ -196,12 +198,12 @@ window.BIBLE_FICHE = {
     { t: "Le décret et la norme parlent de <b>BACS</b>, système d'automatisation et de contrôle du bâtiment ; le guide du ministère l'assimile à une <b>GTB</b>. La <b>GTC</b> n'est définie par aucun texte lu et s'emploie souvent pour la même chose.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-1, 5° ; guide d'application, p. 5 ; NF EN ISO 14644-4, 2023" },
     { t: "Trois étages : le <b>terrain</b> (capteurs, compteurs, actionneurs), les <b>automates</b> qui régulent seuls, la <b>supervision</b> qui montre et programme. Si elle s'arrête, tout continue.", s: "expert", ref: "guide d'application du décret BACS, janvier 2026, p. 6 et 7 ; code de la construction et de l'habitation, article R. 175-3, 4°" },
     { t: "La NF EN ISO 52120-1 range un système en classes <b>D, C, B, A</b>, fonction par fonction. La classe C est la référence, et le guide la tient pour conforme au décret.", s: "norme", ref: "NF EN ISO 52120-1, mars 2022, § 5.5 et tableau 6 ; guide d'application, p. 10" },
-    { t: "Décret BACS : bâtiments tertiaires dont le chauffage ou la climatisation dépasse 70 kW. Au-delà de 290 kW, depuis le 1er janvier 2025 ; au-delà de 70 kW, au renouvellement et au plus tard le 1er janvier 2030.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2" }
+    { t: "Décret BACS : bâtiments tertiaires dont le chauffage ou la climatisation dépasse 70 kW. Au-delà de 290 kW, depuis le 1er janvier 2025 ; au-delà de 70 kW, au renouvellement s'il a lieu depuis le 9 avril 2023, et au plus tard le 1er janvier 2030.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2" }
   ],
 
   chiffres: [
     { valeur: "70 kW", libelle: "Seuil du décret BACS : puissance nominale utile du chauffage ou de la climatisation d'un bâtiment tertiaire. Sur un réseau de chaleur, celle de la sous-station.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, I" },
-    { valeur: "2030", libelle: "1er janvier 2030 : date limite pour l'existant de 70 à 290 kW, plus tôt si le chauffage ou la climatisation est renouvelé.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°" },
+    { valeur: "2030", libelle: "1er janvier 2030 : date limite pour l'existant de 70 à 290 kW, plus tôt si le chauffage ou la climatisation est renouvelé depuis le 9 avril 2023.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°" },
     { valeur: "5 ans", libelle: "Durée de conservation des données de consommation, au pas mensuel.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-3, 1°" },
     { valeur: "0,79", libelle: "Facteur de la classe B pour le chauffage des bureaux, la classe C valant 1 ; 1,44 en classe D, 0,70 en classe A.", s: "norme", ref: "NF EN ISO 52120-1, mars 2022, tableau A.5" }
   ],
@@ -216,9 +218,9 @@ window.BIBLE_FICHE = {
       v_sous: { verdict: "Pas d'obligation BACS", texte: "Sous le seuil, rien n'est imposé. Si l'on en pose un, la NF EN ISO 52120-1 sert à fixer la classe et les fonctions.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, I" },
       q3: { q: "Bâtiment neuf dont le permis a été déposé à partir du 9 avril 2024 ?", choix: [{ r: "Oui", vers: "v_neuf70" }, { r: "Non", vers: "q4" }] },
       v_neuf70: { verdict: "BACS à la livraison, tous systèmes reliés", texte: "Chauffage, climatisation, ventilation, eau chaude, éclairage, production d'électricité, sauf étude montrant un retour sur investissement de plus de dix ans.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 3° ; date du guide d'application, p. 4" },
-      q4: { q: "Le système de chauffage ou de climatisation est-il renouvelé avant 2030 ?", choix: [{ r: "Oui", vers: "v_renouv" }, { r: "Non", vers: "v_2030" }] },
-      v_renouv: { verdict: "BACS au renouvellement", texte: "Le renouvellement déclenche l'obligation sans attendre 2030. On relie le chauffage ou la climatisation de plus de 70 kW, et les autres systèmes qui se remboursent en moins de dix ans.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°" },
-      v_2030: { verdict: "BACS au plus tard le 1er janvier 2030", texte: "Sauf étude montrant qu'il ne se rembourse pas en dix ans. Rien n'interdit de le poser plus tôt, en choisissant une architecture qui pourra s'étendre.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°" },
+      q4: { q: "Le chauffage ou la climatisation a-t-il été renouvelé depuis le 9 avril 2023, ou le sera-t-il avant 2030 ?", choix: [{ r: "Oui", vers: "v_renouv" }, { r: "Non", vers: "v_2030" }] },
+      v_renouv: { verdict: "BACS au renouvellement", texte: "Un renouvellement fait depuis le 9 avril 2023 déclenche l'obligation sans attendre 2030. On relie le chauffage ou la climatisation de plus de 70 kW, et les autres systèmes qui se remboursent en moins de dix ans.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°" },
+      v_2030: { verdict: "BACS au plus tard le 1er janvier 2030", texte: "Sauf étude montrant qu'il ne se rembourse pas en dix ans. Un renouvellement fait avant le 9 avril 2023 n'avance pas cette date. Rien n'interdit de le poser plus tôt, en choisissant une architecture qui pourra s'étendre.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 4°" },
       q5: { q: "Bâtiment neuf dont le permis a été déposé à partir du 22 juillet 2021 ?", choix: [{ r: "Oui", vers: "v_neuf290" }, { r: "Non", vers: "v_2025" }] },
       v_neuf290: { verdict: "BACS à la livraison, tous systèmes reliés", texte: "Sauf étude montrant un retour sur investissement de plus de dix ans.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 1° ; date du guide d'application, p. 4" },
       v_2025: { verdict: "Échéance passée : 1er janvier 2025", texte: "Le bâtiment devait être équipé à cette date, sauf étude montrant un retour sur investissement de plus de dix ans.", s: "texte", ref: "code de la construction et de l'habitation, article R. 175-2, II, 2°" }
@@ -273,7 +275,7 @@ window.BIBLE_FICHE = {
   ],
 
   references: [
-    { s: "texte", t: "Code de la construction et de l'habitation, articles R. 175-1 à R. 175-6 (pilotage des systèmes techniques des bâtiments), version en vigueur au 2 décembre 2026 : R. 175-2 modifié par le décret n° 2025-1343 du 26 décembre 2025 ; article L. 175-2 pour la régulation par pièce. Lus sur Légifrance." },
+    { s: "texte", t: "Code de la construction et de l'habitation, articles R. 175-1 à R. 175-6 (pilotage des systèmes techniques des bâtiments), version en vigueur au 2 décembre 2026 : R. 175-2 modifié par le décret n° 2025-1343 du 26 décembre 2025, et sa rédaction en vigueur du 1er juillet 2021 au 9 avril 2023 ; article L. 175-2 pour la régulation par pièce. Lus sur Légifrance." },
     { s: "expert", t: "Guide d'application du décret BACS, ministère chargé de la construction, version 2, janvier 2026 : niveaux d'une installation, interopérabilité, puissance à prendre en compte, calcul du temps de retour, inspection. Il s'appuie sur l'arrêté du 7 avril 2023, non lu directement." },
     { s: "norme", t: "NF EN ISO 52120-1, mars 2022 : définitions (§ 3), classes A à D (§ 5.5), fonctions et niveaux (tableaux 5 et 6), facteurs d'efficacité (tableau A.5). Elle remplace la NF EN 15232-1 d'août 2017. Lue sous licence, reformulée." },
     { s: "norme", t: "NF S 61-932, décembre 2024 : indépendance du SSI vis-à-vis de la GTB et de la GTC (§ 4.2 et § 4.3), local commun (§ 12.1.2). NF EN ISO 14644-4, 2023, qui écrit GTB ou GTC pour la même chose." },

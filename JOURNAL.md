@@ -2,6 +2,12 @@
 
 <!-- Dernière entrée en haut. Une entrée par session de travail ou par décision. Date au format AAAA-MM-JJ. -->
 
+## 2026-12-10 : fiche GTB, depuis quand le renouvellement compte
+
+- À la demande de l'utilisateur, la fiche GTB précise depuis quand un renouvellement du chauffage ou de la climatisation déclenche l'obligation BACS entre 70 et 290 kW : depuis le 9 avril 2023, date d'entrée en vigueur du décret n° 2023-259 qui a créé cette règle (frise du guide d'application, page 4). La rédaction de l'article R. 175-2 en vigueur du 1er juillet 2021 au 9 avril 2023 ne visait que les bâtiments de plus de 290 kW : un renouvellement plus ancien n'avance pas l'échéance du 1er janvier 2030.
+- Report de la date dans le schéma de l'étape 8 (case à cocher et verdict), la frise, le cours, l'arbre de décision, l'essentiel et les chiffres ; une affirmation et un exemple de calcul ajoutés pour le cas inverse. 122 affirmations, dont 2 à vérifier.
+- Contrôlé dans le panneau navigateur : verdicts du schéma et de l'arbre, frise sans chevauchement, 375 px sans défilement horizontal, aucune erreur. `node tests/verifier_bible.js` : 0 erreur. Non publié.
+
 ## 2026-12-10 : fiches "GTB, GTC et décret BACS" et "Les bases du feu"
 
 - À la demande de l'utilisateur, deux nouvelles fiches pour débutant, chacune dans son commit sur `dev`. La première démêle BACS, GTB et GTC (et ce qu'on appelle à tort GTB), monte les trois étages d'une installation, lit les classes A à D de la NF EN ISO 52120-1 et ce qu'impose le décret BACS (R. 175-1 à R. 175-6 du CCH) selon la puissance et les dates. La seconde sépare réaction au feu (M0 à M4, Euroclasses, correspondance) et résistance au feu (SF, PF, CF et R, E, I), puis l'applique aux planchers, aux isolants de la CVC et aux traversées ; elle renvoie à la fiche du clapet sans la redire.

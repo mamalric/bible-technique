@@ -429,7 +429,7 @@
     commandes.innerHTML =
       '<div class="gc-reglage"><label for="gs-d-r">Puissance</label><input id="gs-d-r" type="range" min="0" max="600" step="10" value="230"><b id="gs-d-v"></b></div>' +
       '<div class="gc-boutons"><button class="bouton" type="button" data-b="existant">Bâtiment existant</button><button class="bouton" type="button" data-b="neuf">Bâtiment neuf, permis récent</button>' +
-      '<label class="gc-coche"><input type="checkbox" id="gs-d-ren"> chauffage ou climatisation renouvelé</label></div>';
+      '<label class="gc-coche"><input type="checkbox" id="gs-d-ren"> chauffage ou climatisation renouvelé depuis le 9 avril 2023</label></div>';
     var r = commandes.querySelector("#gs-d-r"), ren = commandes.querySelector("#gs-d-ren"), bat = "existant";
     function maj() {
       var p = +r.value, date, sous, ref = CCH + "R. 175-2", s = "texte";
@@ -442,8 +442,8 @@
         date = "À la livraison"; sous = "permis déposé depuis le " + (p > 290 ? "22 juillet 2021" : "9 avril 2024") + ", tous systèmes reliés";
         ref += ", II, " + (p > 290 ? "1°" : "3°") + " ; dates du guide d'application, p. 4";
       } else if (p > 290) { date = "1er janvier 2025"; sous = "échéance passée pour l'existant de plus de 290 kW"; ref += ", II, 2°"; }
-      else if (ren.checked) { date = "Dès le renouvellement"; sous = "sans attendre 2030"; ref += ", II, 4°"; }
-      else { date = "1er janvier 2030"; sous = "au plus tard, pour l'existant de 70 à 290 kW"; ref += ", II, 4°"; }
+      else if (ren.checked) { date = "Dès le renouvellement"; sous = "renouvelé depuis le 9 avril 2023 : sans attendre 2030"; ref += ", II, 4°, en vigueur depuis le 9 avril 2023 (décret n° 2023-259)"; }
+      else { date = "1er janvier 2030"; sous = "au plus tard, si rien n'est renouvelé depuis le 9 avril 2023"; ref += ", II, 4°"; }
       cadre.querySelector("#gs-d-date").textContent = date;
       cadre.querySelector("#gs-d-date").style.fill = date === "1er janvier 2025" ? "var(--danger)" : "";
       cadre.querySelector("#gs-d-sous").textContent = sous;
@@ -461,7 +461,7 @@
     var X0 = 40, L = 480, A0 = 2020, A1 = 2031;
     function x(an) { return X0 + (an - A0) / (A1 - A0) * L; }
     var EV = [
-      [2020.55, "juil. 2020", "décret BACS", 0], [2021.55, "22 juil. 2021", "neuf > 290 kW", 1], [2023.27, "avr. 2023", "décret 2023-259", 0],
+      [2020.55, "juil. 2020", "décret BACS", 0], [2021.55, "22 juil. 2021", "neuf > 290 kW", 1], [2023.27, "9 avr. 2023", "renouvelé > 70 kW", 2],
       [2024.27, "9 avr. 2024", "neuf > 70 kW", 1], [2025.0, "1er janv. 2025", "existant > 290 kW", 2], [2025.98, "déc. 2025", "décret 2025-1343", 0],
       [2030.0, "1er janv. 2030", "existant > 70 kW", 2]
     ];
